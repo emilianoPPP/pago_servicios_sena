@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pago de Factura Seguro</title>
+  <link rel="stylesheet" href="Estilos.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Pago de Servicios Seguro</h1>
+
+    <form id="formulario">
+      <label for="tipoDocumento">Tipo de Documento:</label>
+      <select id="tipoDocumento" required>
+        <option value="">Seleccione</option>
+        <option value="CC">Cédula de Ciudadanía</option>
+        <option value="TI">Tarjeta de Identidad</option>
+        <option value="CE">Cédula de Extranjería</option>
+        <option value="NIT">NIT</option>
+      </select>
+
+      <label for="documento">Número de Documento:</label>
+      <input type="text" id="documento" maxlength="15" required />
+
+      <label for="pin">Contraseña (4 dígitos):</label>
+      <input type="password" id="pin" maxlength="4" pattern="\d{4}" required />
+
+      <div class="botones">
+        <button type="submit">Ingresar</button>
+        <button type="button" id="olvidoBtn">¿Olvidaste tu contraseña?</button>
+        <button type="button" id="registroBtn">Registrarse</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
